@@ -4,6 +4,8 @@ use CodeIgniter\Router\RouteCollection;
 
 /** @var RouteCollection $routes */
 $routes->get('/', 'Home::index');
+$routes->get('veiculo/(:num)', 'Home::detalhes/$1');
+$routes->post('veiculo/(:num)/proposta', 'Home::enviarProposta/$1');
 
 $routes->get('login', 'Auth::login');
 $routes->post('login', 'Auth::autenticar');
